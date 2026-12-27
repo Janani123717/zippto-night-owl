@@ -33,3 +33,25 @@ Avoid unconditional free delivery. Test targeted promotions and minimum-order th
 - Data cleaning and analysis
 - A/B experiment evaluation
 - Business recommendations
+
+## M7: AI Judgment and Analytical Limitations
+
+### Where analytical methods helped
+- Python and Pandas helped clean duplicate records, standardize city names and convert timestamps into IST.
+- Statistical testing and bootstrap confidence intervals helped evaluate whether the free-delivery experiment increased night-order frequency.
+- Data analysis helped compare profitability across day and night operations.
+
+### Where human judgment was necessary
+- Duplicate order IDs required a business rule to select the preferred source record.
+- The 12 AM–4 AM night period was defined explicitly to avoid classification errors.
+- Refund records were checked against original order dates to identify pre-launch orders.
+- The business recommendation considered contribution and operating costs, not just order growth.
+
+### Limitations
+- The analysis covers the available dataset period and may not represent future demand.
+- The experiment's weekly lift declined over time, so the initial uplift may not be sustainable.
+- The profitability calculation depends on the accuracy and completeness of the supplied cost assumptions.
+- The experiment's contribution comparison is before allocation of fixed night-store costs.
+
+### Final Judgment
+AI and analytical tools supported data processing and statistical evaluation, but business rules, validation and final recommendations required human judgment. The results suggest that unconditional free delivery should not be expanded without further profitability testing.
